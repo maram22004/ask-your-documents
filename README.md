@@ -1,6 +1,8 @@
 # Ask Your Documents
 
 A RAG app that answers questions from PDF documents and shows the pages it retrieved.
+## Demo
+https://github.com/user-attachments/assets/1d41fc92-9002-4415-8364-45b11f7ca8d5
 
 ## Pipeline
 1. Text extraction with PyMuPDF
