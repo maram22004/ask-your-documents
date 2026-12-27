@@ -1,0 +1,51 @@
+question,doc,page
+When are the new regulations published each year?,regulations,4
+How many credits are needed for an Honours degree?,regulations,6
+What is the longest a full-time Masters student can take to finish?,regulations,8
+When should I apply to have my earlier learning recognised?,regulations,9
+How many credits can be counted from earlier learning towards a Masters?,regulations,10
+Can a student with a disability be assessed in a different way?,regulations,11
+Who decides whether students progress or receive their award?,regulations,11
+Can degree grade boundaries be lowered in exceptional circumstances?,regulations,12
+What mark do I need to pass an undergraduate module?,regulations,13
+What is the pass mark for a postgraduate module?,regulations,13
+What happens if I submit coursework one day late?,regulations,13
+Is coursework accepted three weeks after the deadline?,regulations,13
+How many credits can be compensated in one stage?,regulations,13
+Can a failed dissertation be compensated?,regulations,14
+What average gets a First Class Honours degree?,regulations,14
+Is a final average of 69.5 rounded up?,regulations,15
+What average do I need for a Masters with Distinction?,regulations,16
+How many credits are needed to leave with a Postgraduate Diploma?,regulations,17
+What is an aegrotat award?,regulations,18
+Is my module grade capped after a resit?,regulations,18
+If I resit and score lower which mark counts?,regulations,18
+How many failed credits can an undergraduate carry into the next year?,regulations,19
+Can I appeal a decision about my progression?,regulations,20
+What is the role of an external examiner?,regulations,20
+What date is put on my award as the conferment date?,regulations,21
+Can I get an award if I still owe the university money?,regulations,21
+How long do I have to ask for an exit award?,regulations,21
+Whose signatures must be on a degree certificate?,regulations,22
+How long after withdrawing can I apply to return?,regulations,22
+What is the maximum length of an interruption of study?,regulations,22
+Which loss function was used to train the caries model?,caries,1;3;4;5
+How many CBCT scans and caries patients were in the caries study?,caries,1;2;3;6
+Which software was used to annotate the carious teeth?,caries,3
+Which design choice improved caries segmentation the most?,caries,5
+What patient-level sensitivity did the caries system reach?,caries,5;6
+How many CBCT volumes were used to build the digital twin framework?,framework,1;2
+What Dice scores were reached for teeth and jawbone?,framework,1;4
+What voxel spacing were the scans resampled to?,framework,3
+Who checked the ground truth masks for teeth and bone?,framework,3
+Why is the framework's evaluation not true external validation?,framework,5
+Which engine extracts the text from scanned documents?,ocr,2;3
+How many document categories can the classifier recognise?,ocr,2;3
+How much did preprocessing improve OCR accuracy?,ocr,4
+How often were tables and diagrams detected successfully?,ocr,4
+What accuracy did the whole document system achieve?,ocr,1;4;5
+How many scans were used to train the impacted tooth model?,impacted,1;2;3
+Which backbone network does the impacted tooth model use?,impacted,1;3;6
+What size are the volumes resized to before the impacted tooth model?,impacted,2;3
+How far off is the predicted tooth centre on average?,impacted,1;4;5;6
+Which impaction cases were hardest to predict?,impacted,5
