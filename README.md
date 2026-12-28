@@ -23,8 +23,8 @@ research papers (5 each) and 30 from the university regulations.
 **Research papers**
 1. [An AI-Based 3D Dental Modeling Framework for Digital Twin Dentistry](https://www.researchgate.net/publication/402639066_An_AI-Based_3D_Dental_Modeling_Framework_for_Digital_Twin_Dentistry) (ICCA 2025)
 2. [Multi-Task 3D CNN for Impacted Tooth Classification and Localization in CBCT with 2D/3D Visualization](https://doi.org/10.1109/ITC-EGYPT70422.2026.11765814) (ITC-Egypt 2026)
-3. Deep Learning-Based Detection and 3D Visualization of Dental Caries in Cone Beam Computed Tomography Scans Using U-Net Segmentation (IMSA 2026)
-4. Document Digitization Using Deep Learning: Classification, Preprocessing, and OCR Optimization (ICECCME 2025)
+3. [Deep Learning-Based Detection and 3D Visualization of Dental Caries in Cone Beam Computed Tomography Scans Using U-Net Segmentation](https://doi.org/10.1109/IMSA70415.2026.11700339) (IMSA 2026)
+4. [Document Digitization Using Deep Learning: Classification, Preprocessing, and OCR Optimization](https://doi.org/10.1109/ICECCME64568.2025.11277877) (ICECCME 2025)
 
 **Regulations**
 - [University of Greenwich Academic Regulations for Taught Awards 2026/27](https://www.gre.ac.uk/__data/assets/pdf_file/0023/412934/academic-regulations-for-taught-awards-effective-2026-2027.pdf)
